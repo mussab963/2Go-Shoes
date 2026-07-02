@@ -55,13 +55,8 @@ The project is still under development.
 Planned updates include:
 
 - Product Details page
-- Men's Collection
-- Women's Collection
-- Kids Collection
 - Shopping Cart UI
 - Wishlist
-- Search Improvements
-- Dark/Light Theme
 - Better Animations
 - Performance Optimization
 
